@@ -6,7 +6,7 @@
   "author": "Wolffyx <wolffyx@wolffyx.com>",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Wolffyx/remapprUI.git"
+    "url": "git+https://github.com/Remappr/UIComponents.git"
   },
   "type": "module",
   "sideEffects": [
